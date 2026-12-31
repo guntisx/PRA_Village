@@ -1,6 +1,6 @@
 # PRA-Field 0.3a — Learning how realities interact
 
-This research experiment follows PRA-Field 0.1 (https://github.com/guntisx/PRA_TextWorld) and PRA-Garden 0.2 (https://github.com/guntisx/PRA_PiniTree/tree/main). It makes the **private realities of other agents** part of the world model. It is an exploratory prototype, not a demonstration of general theory of mind or general intelligence.
+This research experiment follows PRA-Field 0.1 (https://github.com/guntisx/PRA_TextWorld) and PRA-Garden 0.2 (https://github.com/guntisx/PRA_PiniTree). It makes the **private realities of other agents** part of the world model. It is an exploratory prototype, not a demonstration of general theory of mind or general intelligence.
 
 ## Run
 
